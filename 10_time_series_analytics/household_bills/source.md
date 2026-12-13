@@ -12,11 +12,19 @@ tahir, ghalib (2020). **Personalized Home Electricity price forecasting**. [IEEE
 
 **File listing excerpt** — Bill Data.xlsx (13.17 KB)
 
+## Public practice table
+
+[monthly_bills.csv](data/monthly_bills.csv) · 26 rows · Derived from the [credited source](source.md) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Each row summarizes one worksheet and month. We read columns B through N in calendar order from the two worksheets, omitting account identifiers. The count covers billing rows. Total, mean and median are in Pakistani rupees. Means are rounded to two decimals.
+
+Plot the median by month for each cohort. Compare the two lines only where their dates overlap.
+
 ## Reuse
 
-Open access · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Check the workbook for household identifiers and any additional notices before public release.
+Open access · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Only the derived table is included here. Keep the original private.
 
-CC BY 4.0 permits sharing covered material with appropriate credit, a license link and disclosure of changes. Privacy, consent and third-party rights require separate review. This entry contains metadata and exercises only. No file was extracted or converted.
+CC BY 4.0 permits sharing covered material with appropriate credit, a license link and disclosure of changes. Privacy, consent and third-party rights require separate review.
 
 ## Related publications listed by IEEE
 

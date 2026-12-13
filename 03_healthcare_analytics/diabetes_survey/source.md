@@ -12,11 +12,19 @@ Syed, Asif Hassan , Khan, Tabrej (2020). **Cross-sectional Type 2 Diabetes Surve
 
 **File listing excerpt** — Survey dataset 6 variable.csv (Size: 72.15 KB)
 
+## Public practice table
+
+[survey_counts.csv](data/survey_counts.csv) · 21 rows · Derived from the [credited source](source.md) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+We counted the two class codes separately for each predictor and response code. Each predictor covers the same 4,896 responses. Filter to one predictor before summing. Class 1 share is its count divided by the group total, rounded to six decimals. Verify code meanings before interpreting the results. No participant profiles are included.
+
+Filter to BMI and compare class shares by code. Label each bar with its denominator.
+
 ## Reuse
 
-Open access · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Link only pending review of participant privacy and consent.
+Open access · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Only the derived table is included here. Keep the original private.
 
-CC BY 4.0 permits sharing covered material with appropriate credit, a license link and disclosure of changes. Privacy, consent and third-party rights require separate review. This entry contains metadata and exercises only. No file was extracted or converted.
+CC BY 4.0 permits sharing covered material with appropriate credit, a license link and disclosure of changes. Privacy, consent and third-party rights require separate review.
 
 ## Related publications listed by IEEE
 

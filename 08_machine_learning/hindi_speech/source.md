@@ -12,11 +12,19 @@ Shukla, Shivam (2020). **Speech Dataset in Hindi Language**. [IEEE DataPort](htt
 
 **File listing excerpt** — Dataset_zip Dataset.zip (452.52 MB)
 
+## Public practice table
+
+[clip_measurements.csv](data/clip_measurements.csv) · 600 rows · Derived from the [credited source](source.md) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+We read each WAV header in memory and kept the dataset split, frame count, sample rate, channels and bit depth. Duration equals frames divided by sample rate, rounded to six decimals. Rows are sorted by measurements within split. No audio, filenames or speaker labels are included.
+
+Compare median duration and the 90th percentile across the two splits using a box plot.
+
 ## Reuse
 
-Open access · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Link only pending review of speaker consent and recording rights.
+Open access · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Only the derived table is included here. Keep the original private.
 
-CC BY 4.0 permits sharing covered material with appropriate credit, a license link and disclosure of changes. Privacy, consent and third-party rights require separate review. This entry contains metadata and exercises only. No file was extracted or converted.
+CC BY 4.0 permits sharing covered material with appropriate credit, a license link and disclosure of changes. Privacy, consent and third-party rights require separate review.
 
 ## Related publications listed by IEEE
 

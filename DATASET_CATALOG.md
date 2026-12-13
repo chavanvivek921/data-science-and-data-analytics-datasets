@@ -2,7 +2,7 @@
 
 Search by topic, DOI or format with Ctrl+F. Each title opens its field guide. The access link leads to download instructions and citations. Coverage and structure reflect file checks where available and source descriptions elsewhere. See the [verification notes](VERIFICATION.md). Unverified entries need file inspection.
 
-All 30 records list CC BY 4.0. The collection excludes subscription files from redistribution. The original [solar ZIP](10_time_series_analytics/milan_solar/data/Dataset-SolarTechLab.zip) is available here. Other records link to IEEE. [Manual download list](DOWNLOADS.md) · [Machine-readable catalog](catalog.csv)
+All 30 records list CC BY 4.0. The collection excludes subscription files from redistribution. The original [solar ZIP](10_time_series_analytics/milan_solar/data/Dataset-SolarTechLab.zip) is available here. The [file inventory](LIBRARY.md) also includes three derived CSVs covering bills, survey counts and speech measurements. [Manual download list](DOWNLOADS.md) · [Machine-readable catalog](catalog.csv)
 
 | Category | Dataset | Level | Format | Coverage | Features or structure | Access | DOI |
 |---|---|---|---|---|---|---|---|

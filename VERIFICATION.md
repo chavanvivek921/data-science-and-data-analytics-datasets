@@ -1,6 +1,6 @@
 # File verification
 
-Checked on 13 December 2026. CSV row counts exclude the header unless noted. Archive counts refer to members or data lines as specified. Files were read in place without changing the originals. Only the SolarTechLab archive is redistributed here.
+Checked on 13 December 2026. CSV row counts exclude the header unless noted. Archive counts refer to members or data lines as specified. Files were read in place without changing the originals. The only original published here is the SolarTechLab archive. All 33 local originals matched their recorded SHA-256 hashes. The [file inventory](LIBRARY.md) links to three additional derived tables and their guides.
 
 | Study | Verified scope | Notes |
 |---|---|---|

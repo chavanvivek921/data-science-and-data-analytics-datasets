@@ -1,6 +1,6 @@
 # Manual download list
 
-IEEE requires sign-in for all selected files. Each link opens the relevant file listing, DOI, access instructions and publication notes. The [original Milan solar ZIP](10_time_series_analytics/milan_solar/data/Dataset-SolarTechLab.zip) is also available in this repository. Use IEEE for the other 29 studies.
+IEEE requires sign-in for all selected files. Each link opens the relevant file listing, DOI, access instructions and publication notes. The [original Milan solar ZIP](10_time_series_analytics/milan_solar/data/Dataset-SolarTechLab.zip) is also available in this repository. Use IEEE for the other 29 originals. The [file inventory](LIBRARY.md) also links to three public practice tables.
 
 ## Open access
 

@@ -4,6 +4,15 @@ Explore 30 IEEE DataPort studies across ten topics. Each guide pairs a research 
 
 **[Browse the catalog](DATASET_CATALOG.md)** · [Filterable CSV index](catalog.csv) · [Download instructions](DOWNLOADS.md) · [Contributing](CONTRIBUTING.md)
 
+## Public files
+
+[Browse all 33 source files and their availability](LIBRARY.md)
+
+- [Milan solar ZIP](10_time_series_analytics/milan_solar/data/Dataset-SolarTechLab.zip) · 525,601 minute readings · Compare output across hours of the day.
+- [survey_counts.csv](03_healthcare_analytics/diabetes_survey/data/survey_counts.csv) · 21 rows · Filter to BMI and compare class shares by code. Label each bar with its denominator. [Guide](03_healthcare_analytics/diabetes_survey/)
+- [clip_measurements.csv](08_machine_learning/hindi_speech/data/clip_measurements.csv) · 600 rows · Compare median duration and the 90th percentile across the two splits using a box plot. [Guide](08_machine_learning/hindi_speech/)
+- [monthly_bills.csv](10_time_series_analytics/household_bills/data/monthly_bills.csv) · 26 rows · Plot the median by month for each cohort. Compare the two lines only where their dates overlap. [Guide](10_time_series_analytics/household_bills/)
+
 ## Start with ten projects
 
 Choose a project below. Read its source notes before downloading. Try the question in Python, reproduce the metric in SQL and compare both answers with the dashboard.
@@ -23,7 +32,7 @@ Choose a project below. Read its source notes before downloading. Try the questi
 
 ## What is included
 
-Start with the [Milan solar project](10_time_series_analytics/milan_solar/). Its [original ZIP](10_time_series_analytics/milan_solar/data/Dataset-SolarTechLab.zip) contains 525,601 one-minute readings and seven fields. The other 29 guides link to the source files. IEEE lists four open-access records and 26 subscription records. Both routes require IEEE sign-in. Subscription originals belong outside the public repository. The [manual list](DOWNLOADS.md) groups all files by access type.
+Start with the [Milan solar project](10_time_series_analytics/milan_solar/). Its [original ZIP](10_time_series_analytics/milan_solar/data/Dataset-SolarTechLab.zip) contains 525,601 one-minute readings and seven fields. Three more studies include derived CSVs. All guides link to IEEE. IEEE lists four open-access records and 26 subscription records. Both routes require IEEE sign-in. Subscription originals belong outside the public repository. The [manual list](DOWNLOADS.md) groups all files by access type.
 
 [File verification notes](VERIFICATION.md) distinguish direct checks from author-reported scope. A session, image, graph node or household is not necessarily a row. Check the file grain and denominators before calculating KPIs. Counts marked unverified remain open for inspection.
 

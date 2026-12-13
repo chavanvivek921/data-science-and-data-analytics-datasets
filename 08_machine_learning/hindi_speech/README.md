@@ -12,6 +12,14 @@ Hindi speech clips were converted from several audio formats into WAV. Use the r
 
 The archive includes one text file. Voice recordings remain private pending confirmation of consent for republication.
 
+## Public practice table
+
+[clip_measurements.csv](data/clip_measurements.csv) · 600 rows · Derived from the [credited source](source.md) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+We read each WAV header in memory and kept the dataset split, frame count, sample rate, channels and bit depth. Duration equals frames divided by sample rate, rounded to six decimals. Rows are sorted by measurements within split. No audio, filenames or speaker labels are included.
+
+Compare median duration and the 90th percentile across the two splits using a box plot.
+
 ## Data dictionary
 
 These concepts and suggested analytical types come from the published description. Check exact headers, units and missing-value codes against the original file. Derived measures and file-level labels may require preparation.
@@ -35,4 +43,4 @@ Track median clip length and total audio minutes.
 
 ## License and access
 
-Open access · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Link only pending review of speaker consent and recording rights. [Review provenance and usage conditions](source.md).
+Open access · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Only the derived table is included here. Keep the original private. [Review provenance and usage conditions](source.md).
