@@ -6,9 +6,11 @@
 
 Applicant characteristics and approval decisions support a study of historical lending patterns. Approval is a different outcome from subsequent repayment.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| 20,000 applications | 37 reported features |
+| 20,000 rows | 37 columns |
+
+Counts include the decision field in the column total.
 
 ## Data dictionary
 

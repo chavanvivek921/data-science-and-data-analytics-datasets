@@ -6,9 +6,11 @@
 
 This telecom benchmark links customer attributes to churn. The contributor credits an upstream Kaggle source. Check the upstream terms before reuse.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| Unverified | 21 fields |
+| 7,043 rows | 20 columns |
+
+The source describes 21 fields upstream. This CSV omits customer ID.
 
 ## Data dictionary
 
@@ -16,7 +18,7 @@ These concepts and suggested analytical types come from the published descriptio
 
 | Field or concept | Meaning or expected type |
 | --- | --- |
-| Customer ID | key |
+| Contract | category |
 | Churn | binary target |
 | Customer attributes | 19 predictors |
 
@@ -24,11 +26,11 @@ These concepts and suggested analytical types come from the published descriptio
 
 **Which customer groups have the largest gap in observed churn?**
 
-Track churn fraction and distinct customers.
+Track churn fraction and row counts.
 
-- **Python** — Exclude the customer key and compare stratified logistic regression with a majority baseline.
-- **SQL** — Test for repeated customer IDs and conflicting churn labels before aggregating.
-- **Power BI** — Churn and customer counts by selected service group. Include the observation count and active filters.
+- **Python** — Compare stratified logistic regression with a majority baseline.
+- **SQL** — Compute churn share by Contract and tenure band using conditional aggregation.
+- **Power BI** — Churn and record counts by selected service group. Include the observation count and active filters.
 
 ## License and access
 

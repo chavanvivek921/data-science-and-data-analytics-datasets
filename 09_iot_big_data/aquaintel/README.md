@@ -6,9 +6,11 @@
 
 An Arduino irrigation rig measured flow, water levels and soil moisture across three soil profiles. The labels distinguish baseline from normal irrigation.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| 3,886 readings | 8 documented fields |
+| 3,886 rows | 8 columns |
+
+The delivered headers match the published dictionary.
 
 ## Data dictionary
 

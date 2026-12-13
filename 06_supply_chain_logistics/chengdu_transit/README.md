@@ -6,9 +6,11 @@
 
 The Chengdu bus and metro network connects adjacent stops on included lines. The source excludes selected low-density services.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| 10,652 nodes and 15,476 edges | Graph |
+| 1,407 bus and 16 subway lines | Route lists and GeoJSON |
+
+The published graph size refers to a derived network. Raw route files contain ordered stop lists.
 
 ## Data dictionary
 

@@ -6,9 +6,11 @@
 
 Jade sellers streamed on Douyin in March and April 2024. Compare assortments with gross merchandise value (GMV) and audience growth.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| 1,556 sessions | Unverified |
+| 1,802 rows | 77 columns |
+
+The source describes 1,556 sessions. Resolve the observation grain before counting sessions.
 
 ## Data dictionary
 

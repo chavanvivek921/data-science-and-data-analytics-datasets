@@ -2,13 +2,15 @@
 
 [Catalog](../../DATASET_CATALOG.md) · [IEEE DataPort](https://ieee-dataport.org/documents/banking-sector-data-loans) · [10.21227/pmrg-n341](https://doi.org/10.21227/pmrg-n341) · [Download instructions and references](source.md)
 
-**Finance** · Advanced · ZIP with CSV
+**Finance** · Advanced · ZIP with ARFF
 
 A commercial bank in China supplied coded loan records. The source describes private bank data and a transformed schema. Keep all records private and verify the delivered schema separately.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| 29,723 original loan samples | 67 original attributes |
+| 29,723 data lines | 60 ARFF attributes |
+
+The ZIP contains an ARFF file despite its CSV-style name. The 67 attributes described by the source refer to the original database.
 
 ## Data dictionary
 

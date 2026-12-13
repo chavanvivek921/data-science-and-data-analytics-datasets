@@ -6,9 +6,11 @@
 
 A field node in Narrabri, Australia recorded soil moisture and temperature at 20, 40 and 60 centimetres.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
 | One pilot farm | 3 depths |
+
+The original Excel container passed its integrity check. Depth count comes from the record.
 
 ## Data dictionary
 

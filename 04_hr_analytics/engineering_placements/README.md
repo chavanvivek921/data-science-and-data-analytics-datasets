@@ -6,9 +6,11 @@
 
 Indian engineering colleges report placement outcomes, recruiter participation and compensation bands by academic year.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| 2022–2024 institution-years | Unverified |
+| 180 rows | 31 columns |
+
+Check institution spelling before grouping by year.
 
 ## Data dictionary
 

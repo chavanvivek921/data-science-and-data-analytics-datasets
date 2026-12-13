@@ -6,9 +6,11 @@
 
 A Dutch hospital recorded billing activity over three years. Separate duration files cover four paths through the billing process.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| 4 task types | 1 duration column per task file |
+| 101,382 duration rows | 1 column per CSV |
+
+The time column contains 937, 49,804, 19,133 and 31,508 observations in CN_B, CO_B, N_F and CD_F respectively. These are task observations, not distinct patients.
 
 ## Data dictionary
 

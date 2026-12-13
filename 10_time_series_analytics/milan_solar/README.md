@@ -6,23 +6,35 @@
 
 SolarTech Lab in Milan recorded photovoltaic module output and weather. The source specifies CET and marks missing measurements as NaN.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| One-minute observations | 7 listed fields |
+| 525,601 rows | 7 columns |
+
+The semicolon-delimited CSV spans 1 January 2017 at 00:00 through 1 January 2018 at 00:00 inclusive. Exclude the final boundary timestamp when aggregating calendar year 2017.
+
+[Original ZIP](data/Dataset-SolarTechLab.zip)
 
 ## Data dictionary
 
-These concepts and suggested analytical types come from the published description. Check exact headers, units and missing-value codes against the original file. Derived measures and file-level labels may require preparation.
+Headers verified against Dataset-SolarTechLab.csv. Units follow the IEEE record. Load the ZIP directly with pandas from this folder.
+
+```python
+import pandas as pd
+
+solar = pd.read_csv("data/Dataset-SolarTechLab.zip", sep=";")
+solar["Time"] = pd.to_datetime(solar["Time"], format="%d-%b-%Y %H:%M:%S")
+print(solar.shape, solar.isna().sum())
+```
 
 | Field or concept | Meaning or expected type |
 | --- | --- |
-| Timestamp | CET date and time |
-| Pm | watts |
-| Tair | degrees Celsius |
-| GHI | horizontal irradiance W per square metre |
-| GPOA | plane irradiance W per square metre |
-| Ws | metres per second |
-| Wd | direction in degrees |
+| Time | CET date and time |
+| PV_Power | watts |
+| T_air | degrees Celsius |
+| G_h | horizontal irradiance W per square metre |
+| G_tilt | plane irradiance W per square metre |
+| W_s | metres per second |
+| W_d | direction in degrees |
 
 ## Practice project
 
@@ -36,4 +48,4 @@ Track median power by irradiance band and missing-minute rate.
 
 ## License and access
 
-Open access · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Review the scientific-use statement and archive notices before public release. [Review provenance and usage conditions](source.md).
+Open access · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit the authors and link the license when sharing. [Review provenance and usage conditions](source.md).

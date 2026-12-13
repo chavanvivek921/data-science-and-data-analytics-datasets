@@ -6,9 +6,11 @@
 
 Five-minute weather readings across 18 Indian states include soil and crop tags. The source describes a 30-day collection window.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| About 230,000 readings across 25 stations | Unverified |
+| 130,615 rows | 19 columns |
+
+The description estimates 230,000 records. Use the delivered row count for coverage analysis.
 
 ## Data dictionary
 

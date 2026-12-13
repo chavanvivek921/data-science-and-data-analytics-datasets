@@ -4,11 +4,13 @@
 
 **Time series** · Beginner · XLSX
 
-Monthly electricity bills in Pakistani rupees span two groups. The abstract reports 70 users but the sheet descriptions list 39 and 30. Verify household identities and dates before combining.
+Monthly electricity bills in Pakistani rupees span two groups. Check dates and unique identifiers before combining the two sheets.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| Two sheets, user count disputed | Unverified |
+| 70 billing rows | 14 columns |
+
+Sheet1 contains 40 rows of bills and Sheet2 contains 30. Each has 13 numeric monthly amounts and an account-like identifier. The source instructions describe 39 rows for Sheet1. Treat the workbook as private.
 
 ## Data dictionary
 

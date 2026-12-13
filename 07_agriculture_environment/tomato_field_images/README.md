@@ -6,9 +6,11 @@
 
 Field photographs of tomato leaves from Maharashtra support computer vision practice under variable backgrounds.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| 3 collection locations | 764 × 640 pixels |
+| 1,789 JPG and 17 PNG files | Image archive |
+
+Counts refer to file extensions. Verify mask and image relationships before training.
 
 ## Data dictionary
 

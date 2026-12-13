@@ -6,9 +6,11 @@
 
 A cross-sectional survey sampled students and staff in western Saudi Arabia. Associations in this sample cannot establish future disease incidence.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| University survey sample | Unverified |
+| 4,896 rows | 7 columns |
+
+The file contains six coded predictors and one class field. Check the response codebook before interpreting the categories.
 
 ## Data dictionary
 
@@ -16,9 +18,9 @@ These concepts and suggested analytical types come from the published descriptio
 
 | Field or concept | Meaning or expected type |
 | --- | --- |
-| Survey answer | closed category |
-| Risk factor | observable or reported measure |
-| Diabetes status | confirm coding in questionnaire |
+| Region, Gender | coded categories |
+| BMI, Diet, BP, Smoking | categorical risk factors |
+| Class | binary label, confirm coding in questionnaire |
 
 ## Practice project
 

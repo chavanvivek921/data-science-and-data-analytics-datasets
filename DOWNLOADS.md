@@ -1,13 +1,13 @@
 # Manual download list
 
-IEEE requires sign-in for all selected files. Each link opens the relevant file listing, DOI, access instructions and publication notes. No raw files have been added.
+IEEE requires sign-in for all selected files. Each link opens the relevant file listing, DOI, access instructions and publication notes. The [original Milan solar ZIP](10_time_series_analytics/milan_solar/data/Dataset-SolarTechLab.zip) is also available in this repository. Use IEEE for the other 29 studies.
 
 ## Open access
 
 - [Cross-sectional Type 2 Diabetes Survey of Saudi Arabia (Western Province)](03_healthcare_analytics/diabetes_survey/source.md) · CSV
 - [Speech Dataset in Hindi Language](08_machine_learning/hindi_speech/source.md) · ZIP with WAV
 - [Personalized Home Electricity price forecasting](10_time_series_analytics/household_bills/source.md) · XLSX
-- [Photovoltaic power and weather parameters](10_time_series_analytics/milan_solar/source.md) · ZIP with CSV
+- **Included locally** · [Photovoltaic power and weather parameters](10_time_series_analytics/milan_solar/source.md) · ZIP with CSV
 
 ## Subscription
 

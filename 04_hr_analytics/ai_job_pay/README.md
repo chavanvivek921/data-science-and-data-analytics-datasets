@@ -6,9 +6,11 @@
 
 A snapshot of 16 job platforms includes advertised rates for AI training work. Listed pay may be a ceiling and does not measure realized earnings.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| 4,269 roles on 2 Dec 2026 | Unverified |
+| 4,269 role rows | 20 columns in roles.csv |
+
+Counts refer to roles.csv only.
 
 ## Data dictionary
 

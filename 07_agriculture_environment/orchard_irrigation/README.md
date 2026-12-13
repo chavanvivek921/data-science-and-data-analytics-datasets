@@ -6,9 +6,11 @@
 
 WAPPFRUIT monitored orchard conditions during an observation campaign and an irrigation trial. Compare experimental and conventional sites within matching periods.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| 2022 and 2023 campaigns | Unverified |
+| 32 CSV and 24 XLSX files | Multiple tables |
+
+Read the included PDF documentation before combining station tables.
 
 ## Data dictionary
 

@@ -6,9 +6,11 @@
 
 Retail listings in Peru support matching the same item across online shops. Some listing and image links may have expired.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| Unverified | Unverified |
+| 2 CSV files | See archive |
+
+The ZIP contains two separate CSV tables. Verify the match key before joining.
 
 ## Data dictionary
 

@@ -6,9 +6,11 @@
 
 Indian e-commerce review annotations include several labeling methods. The archive distinguishes assigned sentiment from the process used to label it.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| 800 reviews | Unverified |
+| 800 reviews | See data_dictionary.csv |
+
+Counted the review file separately from the supplied train, validation and test splits.
 
 ## Data dictionary
 

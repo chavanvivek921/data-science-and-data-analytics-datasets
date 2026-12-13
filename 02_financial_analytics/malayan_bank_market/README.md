@@ -6,9 +6,11 @@
 
 Daily Malayan Banking Berhad market observations are aligned with Malaysian macroeconomic series. Check release dates before treating indicators as available to a forecast.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| July 2004–August 2024 | Unverified |
+| 7,336 rows | 11 columns |
+
+Use Date as the time axis and verify trading-day alignment.
 
 ## Data dictionary
 

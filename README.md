@@ -23,9 +23,9 @@ Choose a project below. Read its source notes before downloading. Try the questi
 
 ## What is included
 
-The repository currently contains 30 guides and zero raw datasets. IEEE lists four open-access records and 26 subscription records. Both routes require IEEE sign-in. Subscription originals belong outside the public repository. The [manual list](DOWNLOADS.md) groups all files by access type.
+Start with the [Milan solar project](10_time_series_analytics/milan_solar/). Its [original ZIP](10_time_series_analytics/milan_solar/data/Dataset-SolarTechLab.zip) contains 525,601 one-minute readings and seven fields. The other 29 guides link to the source files. IEEE lists four open-access records and 26 subscription records. Both routes require IEEE sign-in. Subscription originals belong outside the public repository. The [manual list](DOWNLOADS.md) groups all files by access type.
 
-The catalog records author-reported scope. A session, image, graph node or household is not necessarily a row. Check the file grain and denominators before calculating KPIs. Counts marked unverified remain open for inspection.
+[File verification notes](VERIFICATION.md) distinguish direct checks from author-reported scope. A session, image, graph node or household is not necessarily a row. Check the file grain and denominators before calculating KPIs. Counts marked unverified remain open for inspection.
 
 ## Practice workspace
 

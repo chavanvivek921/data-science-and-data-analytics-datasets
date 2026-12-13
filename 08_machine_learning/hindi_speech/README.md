@@ -6,9 +6,11 @@
 
 Hindi speech clips were converted from several audio formats into WAV. Use the recordings for audio quality and feature extraction exercises.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| 600 recordings from 100 speakers | 5 training and 1 test sample per speaker |
+| 600 WAV files | 100 speakers reported |
+
+The archive includes one text file. Voice recordings remain private pending confirmation of consent for republication.
 
 ## Data dictionary
 

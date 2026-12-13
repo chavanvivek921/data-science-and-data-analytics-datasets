@@ -14,9 +14,11 @@ Leva, Sonia, Nespoli, Alfredo , Pretto, Silvia, Mussetta, Marco, Ogliari, Emanue
 
 ## Reuse
 
-Open access · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Review the scientific-use statement and archive notices before public release.
+Open access · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The description invites scientific research and validation. The archive contains a single CSV with no separate terms.
 
-CC BY 4.0 permits sharing covered material with appropriate credit, a license link and disclosure of changes. Privacy, consent and third-party rights require separate review. This entry contains metadata and exercises only. No file was extracted or converted.
+CC BY 4.0 permits sharing covered material with appropriate credit, a license link and disclosure of changes. Privacy, consent and third-party rights require separate review. Unmodified archive from IEEE DataPort, retrieved 13 December 2026. [Original ZIP](data/Dataset-SolarTechLab.zip) · 5,935,007 bytes. The ZIP passed CRC validation. The CSV was inspected in memory without conversion.
+
+SHA-256 — `ef09926e1a9c99051f30daf879aa42bcb23d82e15817696b1dfd853094f53b1e`
 
 ## Related publications listed by IEEE
 

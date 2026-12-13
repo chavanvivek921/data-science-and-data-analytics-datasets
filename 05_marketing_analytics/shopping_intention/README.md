@@ -6,9 +6,11 @@
 
 Each online shopping session represents a different visitor in the sampled year. Revenue indicates a purchase outcome rather than a currency amount.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| 12,330 sessions | 18 attributes including target |
+| 12,330 rows | 18 columns |
+
+Revenue is included in the field count.
 
 ## Data dictionary
 

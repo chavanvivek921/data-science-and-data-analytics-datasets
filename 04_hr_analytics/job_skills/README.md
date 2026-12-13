@@ -6,9 +6,11 @@
 
 Extracted skills from job postings cover analysts, scientists, engineers and architects. A skill mention is the counting unit.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| 4 job families | 2 fields |
+| 3,671 rows | 2 columns |
+
+Use a semicolon delimiter. The headers are search_keyword and skill.
 
 ## Data dictionary
 

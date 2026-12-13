@@ -6,9 +6,11 @@
 
 MEVGAL recorded daily sales of yogurt products. Product-specific files support comparisons of volume and seasonal demand.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| 7 products over 2020–2022 | 13 features |
+| 21 workbooks | 13 source-reported features |
+
+The archive contains individual product-year workbooks. Confirm common headers before appending.
 
 ## Data dictionary
 
