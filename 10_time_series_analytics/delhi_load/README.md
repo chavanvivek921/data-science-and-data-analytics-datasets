@@ -6,9 +6,11 @@
 
 Delhi load and weather observations span January 2018 to March 2025. Demand forecasting requires weather information available at prediction time.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| 60,593 hourly observations | Unverified |
+| 60,593 rows | 10 columns |
+
+Use datetime for the hourly index and load as the measured response.
 
 ## Data dictionary
 

@@ -6,9 +6,11 @@
 
 Russian cursive word images come with separate training and test partitions for text recognition.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| 12,500 images | 10,000 train and 2,500 test |
+| 12,500 PNG images | 2 CSV files |
+
+Image count verified from ZIP members. The archive also contains one text file.
 
 ## Data dictionary
 

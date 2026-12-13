@@ -6,9 +6,11 @@
 
 A food warehouse recorded box arrivals and available cranes. The event clock may be offset for anonymity.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| One row per inbound box | 4 documented fields |
+| 177,185 events | 4 columns |
+
+Each row records the arrival of one box. Use relative timestamps to measure gaps.
 
 ## Data dictionary
 

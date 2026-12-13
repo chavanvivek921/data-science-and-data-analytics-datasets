@@ -6,9 +6,11 @@
 
 Staff at a hospital in Karachi answered questions on acceptance and satisfaction with hospital information systems.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| 72 respondents | 31 questions |
+| 72 CSV lines including any header | 34 columns |
+
+The study describes 72 respondents and 31 questions. Check the header and administrative fields before setting the denominator.
 
 ## Data dictionary
 

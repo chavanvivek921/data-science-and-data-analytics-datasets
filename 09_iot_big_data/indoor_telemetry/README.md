@@ -6,9 +6,11 @@
 
 An indoor ESP32 node records pressure, temperature and a motion signal. Confirm the reported jerk units with the source before interpreting magnitudes.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| One-second sampling | 5 fields |
+| 20,000 readings | 5 columns |
+
+The timestamp field orders the observations. Inspect missing intervals before calculating event rates.
 
 ## Data dictionary
 

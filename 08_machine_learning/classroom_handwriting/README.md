@@ -6,9 +6,11 @@
 
 Lecture frames pair completed board writing with transcriptions. Board type and writer information support domain-specific evaluation.
 
-| Source-reported coverage | Features or structure |
+| File coverage | Features or structure |
 | --- | --- |
-| Unverified | Unverified |
+| 1,222 JPG and 4 PNG files | 1 JSON file |
+
+Verify the annotation mapping before treating every image file as an independent training example.
 
 ## Data dictionary
 
